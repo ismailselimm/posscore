@@ -1,0 +1,91 @@
+{
+ "_liked_by": "[]",
+ "charts": [],
+ "content": "[{\"id\":\"5ikcpRjCQR\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h1\\\"><b>POSScore</b></span>\",\"col\":12}},{\"id\":\"aFb2GM-vnj\",\"type\":\"card\",\"data\":{\"card_name\":\"D\u00f6viz Kurlar\u0131\",\"col\":4}},{\"id\":\"So1PddmVIt\",\"type\":\"card\",\"data\":{\"card_name\":\"D\u00f6viz Kurlar\u0131n\u0131 \u00c7ek\",\"col\":4}},{\"id\":\"cbNhWX4qnv\",\"type\":\"card\",\"data\":{\"card_name\":\"D\u00f6viz Kuru Loglar\u0131\",\"col\":4}}]",
+ "creation": "2025-08-22 14:09:16.213986",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "solid-success",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "POSScore",
+ "links": [
+  {
+   "description": "TCMB d\u00f6viz entegrasyonu i\u00e7in temel ayarlar\u0131n yap\u0131ld\u0131\u011f\u0131 ekran. Buradan baz para birimini, kullan\u0131lacak kurlar\u0131 ve di\u011fer se\u00e7enekleri y\u00f6netebilirsiniz.",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "D\u00f6viz Kurlar\u0131n\u0131 \u00c7ek",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TCMB Settings",
+   "link_count": 0,
+   "link_to": "TCMB Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "TCMB servisinden yap\u0131lan kur \u00e7ekimlerinin kay\u0131tlar\u0131. Ba\u015flang\u0131\u00e7 - bitis zamanlar\u0131, durumlar ve hata mesajlar\u0131 burada listelenir.",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "D\u00f6viz Kuru Loglar\u0131",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TCMB Log",
+   "link_count": 0,
+   "link_to": "TCMB Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "Sisteme kaydedilen t\u00fcm d\u00f6viz kurlar\u0131. TCMB\u2019den gelen verilerle olu\u015fan g\u00fcnl\u00fck kurlar\u0131 burada g\u00f6r\u00fcnt\u00fcleyebilirsiniz.",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "D\u00f6viz Kurlar\u0131",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Currency Exchange",
+   "link_count": 0,
+   "link_to": "Currency Exchange",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-08-22 15:26:09.321653",
+ "modified_by": "ismailselimgarip@gmail.com",
+ "module": "PossCore",
+ "name": "POSScore",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Build",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 50.0,
+ "shortcuts": [],
+ "title": "POSScore"
+}

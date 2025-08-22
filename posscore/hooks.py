@@ -16,3 +16,8 @@ scheduler_events = {
     "hourly": ["posscore.api.tcmb_fetch_now"],
     # "daily": ["posscore.api.tcmb_fetch_now"],
 }
+
+fixtures = fixtures if 'fixtures' in globals() else []
+fixtures += [
+    {"dt": "Workspace", "filters": [["name", "=", "POSScore"]]}
+]
